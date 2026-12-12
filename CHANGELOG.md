@@ -1,5 +1,12 @@
 # 更新记录
 
+## 0.7.1 (2026-12-12)
+
+- 关闭本插件的自动检查时，同时取消排队与进行中的后台检查，忽略迟到结果。手动检查和其他插件不受影响；重启时保留完整的插件更新缓存并跳过损坏记录。
+- Cancel queued and in-flight background checks per plugin without interrupting manual checks or other plugins. Keep the complete update cache across restarts and skip malformed records.
+- 避免迟到的轮询结果覆盖更新页面的新状态。
+- Prevent a delayed poll from replacing a newer status in the update controls.
+
 ## 0.7.0 (2026-11-28)
 
 - Socket Mode 收到私信或对机器人的提及时，可通过 `triggerTaskId` 唤醒已有 DSH 定时任务。每条连接在 60 秒内合并后续唤醒，卸载或修改目标时取消原任务的待投递请求。
