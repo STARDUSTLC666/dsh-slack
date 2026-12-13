@@ -2,9 +2,9 @@
 
 # Slack
 
-> **Bring task notifications, thread collaboration, history lookup, file sharing, and a two-way inbox straight into Slack.**
+> **Read a Slack discussion and share your result or file in the same thread.**
 
-Slack integration plugin for DeepSeek Harness (`>=0.2.2-rc.3`), supporting native Markdown channel alerts, thread replies, channel & thread history reading, file uploads, emoji reactions, optional Socket Mode inbox reception, offline/online health diagnostics, and controlled backoff reconnects.
+Connect Slack to DeepSeek Harness to read channel history, review threads, post replies and upload files. Enable the optional Socket Mode inbox to receive messages in real time and check connection status. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/dsh-slack)](https://www.npmjs.com/package/dsh-slack) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-slack-downloads.svg)](https://www.npmjs.com/package/dsh-slack) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-slack-total-downloads.svg)](https://www.npmjs.com/package/dsh-slack)
 

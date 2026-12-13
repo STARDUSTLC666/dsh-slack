@@ -2,9 +2,9 @@
 
 # Slack
 
-> **让任务通知、线程协作、历史上下文、文件分享与双向收件箱自然融入你的 Slack 工作区。**
+> **读完 Slack 讨论串，再把任务结果和文件发回原处。**
 
-DeepSeek Harness（`>=0.2.2-rc.3`）Slack 集成插件，支持原生 Markdown 频道发信、线程跟进、历史与线程上下文读取、文件上传、表情回应、可选 Socket Mode 双向收件箱、在线/离线连接诊断与受控退避重连。
+连接 Slack 后，在 DeepSeek Harness 中读取频道历史和讨论串，发送消息、回复或上传文件。需要接收实时消息时，可以启用 Socket Mode 收件箱并检查连接状态。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/dsh-slack)](https://www.npmjs.com/package/dsh-slack) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-slack-downloads.svg)](https://www.npmjs.com/package/dsh-slack) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-slack-total-downloads.svg)](https://www.npmjs.com/package/dsh-slack)
 
